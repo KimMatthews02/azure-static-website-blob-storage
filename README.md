@@ -5,6 +5,9 @@
 ![Architecture](https://img.shields.io/badge/Architecture-PaaS%20%7C%20Serverless-6A5ACD)
 ![Status](https://img.shields.io/badge/Lab-Completed-success)
 
+## 🎬 Watch Me Build This Lab!
+
+
 ## Project Overview
 
 This lab demonstrates how to deploy a simple public-facing static website using **Azure Blob Storage static website hosting**. Instead of provisioning and maintaining a virtual machine or web server, the website's HTML content is stored in an Azure Storage Account and served through the static website endpoint.
