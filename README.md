@@ -6,6 +6,7 @@
 ![Status](https://img.shields.io/badge/Lab-Completed-success)
 
 ## 🎬 Watch Me Build This Lab!
+https://www.loom.com/share/c3511c8d1d26446a9b645fe1f6d4a92e
 
 
 ## Project Overview
